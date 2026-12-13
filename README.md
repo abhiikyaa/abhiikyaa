@@ -1,49 +1,57 @@
-<div align="center">Hey there, I'm Ravi Ranjan Kumar 👋
-Java Developer • Full-Stack Developer • Problem Solver
-<p>
-  <a href="https://abhiikumar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ravi-ranjan-kumar-r-760102343"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/abhiikyaa"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://codolio.com/profile/AbhiiKumar"><img src="https://img.shields.io/badge/Codolio-DSA%20Profile-7B2CBF?style=for-the-badge" alt="Codolio"></a>
-</p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+useful+things+with+Java+%26+React;Learning+Spring+Boot+and+Backend+Development;Practising+Data+Structures+%26+Algorithms;Turning+ideas+into+working+projects" alt="Typing intro"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F2027,50:203A43,100:2C5364&height=3&section=header" width="100%" alt="divider"></div>👨‍💻 About Me
-- 🎓 Computer Science undergraduate at Galgotias University (2023–2027).
-- ☕ Working with Java, strengthening problem-solving and core computer science fundamentals.
-- 🌐 Building across the stack with React, JavaScript, TypeScript, and REST APIs.
-- 🍃 Learning Spring Framework and Spring Boot to grow into backend development.
-- 🧠 Regularly practising Data Structures & Algorithms.
-- 🚀 Interested in building practical, reliable software and learning how systems work behind the scenes.
-I believe in learning by building, understanding the fundamentals, and improving one commit at a time.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:123B52,100:087E8B&height=230&section=header&text=Ravi%20Ranjan%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=JAVA%20%7C%20FULL-STACK%20DEVELOPMENT%20%7C%20PROBLEM%20SOLVING&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Ravi Ranjan Kumar profile banner"/><p>
+  <a href="https://abhiikumar.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-087E8B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/ravi-ranjan-kumar-r-760102343"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/abhiikyaa"><img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://codolio.com/profile/AbhiiKumar"><img src="https://img.shields.io/badge/CODOLIO-6C4AB6?style=for-the-badge&logo=leetcode&logoColor=white" alt="Codolio"/></a>
+</p><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=42D6C5&center=true&vCenter=true&width=720&lines=I+build+interfaces+and+the+APIs+behind+them.;Currently+growing+with+Java+%26+Spring+Boot.;Learning+deeply.+Building+consistently." alt="Developer tagline"/></div>01 — A little about me
+I'm a Computer Science undergraduate at Galgotias University (2023–2027), interested in building software that is useful, maintainable, and thoughtfully engineered.
 
-🧰 Tech Stack
-<div align="center">Languages
-<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,sql" alt="Java, JavaScript, TypeScript, HTML, CSS and SQL">Frontend
-<img src="https://skillicons.dev/icons?i=react,tailwind" alt="React and Tailwind CSS">Backend & Database
-<img src="https://skillicons.dev/icons?i=spring,nodejs,mysql,supabase" alt="Spring, Node.js, MySQL and Supabase">Tools
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman" alt="Git, GitHub, IntelliJ IDEA, VS Code and Postman"></div>🚀 Projects
-Project	What it does	Tech
-API Sentinel	API monitoring and incident-management system focused on tracking API health and handling incidents.	Java · Spring Boot · REST API
-Smart Crop Advisory	A farmer-support concept with crop guidance, multilingual access, and voice-friendly interaction.	React · JavaScript · UI
-Harit Kranti	A web platform concept designed to make useful agricultural information more accessible to farmers.	React · JavaScript · TypeScript
+My current path combines Java and backend development with a hands-on foundation in React and modern frontend technologies. I enjoy understanding how an application works end to end — from the user interface to the API and data layer.
+- ☕ Strengthening Java, OOP, Collections, and problem-solving fundamentals.
+- 🌱 Learning Spring Framework, Spring Boot, and REST API development.
+- ⚛️ Building responsive interfaces with React, JavaScript, and TypeScript.
+- 🧩 Practising Data Structures & Algorithms and core CS concepts.
+My approach: understand the fundamentals, build something real, then make it better.
+
+02 — Technology toolkit
+<div align="center">LANGUAGES
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,mysql&theme=dark" alt="Java, JavaScript, TypeScript, HTML, CSS and MySQL"/>
+FRONTEND
+<img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" alt="React and Tailwind CSS"/>
+BACKEND & DATA
+<img src="https://skillicons.dev/icons?i=spring,mysql,supabase&theme=dark" alt="Spring Boot, MySQL and Supabase"/>
+DEVELOPER TOOLS
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman&theme=dark" alt="Git, GitHub, IntelliJ IDEA, VS Code and Postman"/></div>03 — Selected work
+🛰️ API Sentinel
+API Monitoring & Incident Management System
+
+A project focused on monitoring API health, identifying service issues, and managing incidents through a structured workflow.
+
+Java Spring Boot REST APIs
+
+Current focus: backend architecture, API design, and incident workflows.
+🌾 Smart Crop Advisory
+A farmer-support application concept designed around accessible crop guidance, multilingual interaction, and voice-friendly experiences.
+
+React JavaScript Frontend
+🌱 Harit Kranti
+A web platform concept aimed at making practical agricultural information more accessible through a straightforward user experience.
+
+React JavaScript TypeScript
+04 — What I'm working on now
+<div align="center">Focus area	Current learning path
+Backend	Java · Spring Boot · REST API design
+Frontend	React · TypeScript · Responsive UI
+Computer Science	OOP · DBMS · SQL · Operating Systems
+Problem solving	Data Structures & Algorithms
 
 
-Project details and technology may evolve as development progresses. Visit my repositories for the latest implementation.
+</div>05 — GitHub activity
+<div align="center"><img height="175" src="https://github-readme-stats.vercel.app/api?username=abhiikyaa&show_icons=true&hide_border=true&bg_color=0D1117&title_color=42D6C5&icon_color=42D6C5&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-streak-stats.herokuapp.com?user=abhiikyaa&hide_border=true&background=0D1117&ring=42D6C5&fire=42D6C5&currStreakLabel=42D6C5&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiikyaa&layout=compact&hide_border=true&bg_color=0D1117&title_color=42D6C5&text_color=C9D1D9" alt="Most used programming languages"/></div>06 — Find me around the web
+<div align="center"><a href="https://abhiikumar.vercel.app"><img src="https://img.shields.io/badge/Explore_my_portfolio-087E8B?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio"/></a>
+<a href="https://www.linkedin.com/in/ravi-ranjan-kumar-r-760102343"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/abhiikyaa"><img src="https://img.shields.io/badge/Explore_my_repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
 
-📊 GitHub Overview
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhiikyaa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=abhiikyaa&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-</div><div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiikyaa&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
-</div>🎯 Currently Focused On
-- ☕ Core Java, OOP, Collections, and problem-solving
-- 🌱 Spring Boot, REST API design, and backend fundamentals
-- 🧩 DSA practice and interview preparation
-- 🔗 Connecting frontend applications with backend services
-🤝 Let's Connect
-I'm always happy to connect with fellow developers, discuss projects, and learn from the community.
-<div align="center">
-  <a href="https://www.linkedin.com/in/ravi-ranjan-kumar-r-760102343"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-  <a href="https://abhiikumar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-black?style=for-the-badge&logo=vercel" alt="Portfolio"></a>
-  <a href="mailto:"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</div><div align="center">✨ Code. Learn. Build. Repeat.
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="footer banner"></div>
+<img src="https://komarev.com/ghpvc/?username=abhiikyaa&style=flat&color=087E8B&label=PROFILE+VIEWS" alt="Profile views"/>Build with purpose. Learn without limits.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:123B52,100:087E8B&height=110&section=footer" width="100%" alt="Footer banner"/></div>
